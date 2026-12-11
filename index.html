@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 我的卡路里我的水 / My Calorie My Water</title>
+<meta name="description" content="「我的卡路里我的水」Android 应用的隐私政策、第三方 SDK 清单、数据来源与开源许可声明。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="page-head">
+  <p class="brand">我的卡路里我的水 · My Calorie My Water</p>
+  <h1>隐私政策</h1>
+  <p class="meta">版本 v1 · 生效日期 2026-12-11 · 适用于 Android 应用 <code>com.mycaloriemywater</code></p>
+  <nav class="jump">
+    <a href="#zh">中文</a> ·
+    <a href="#en">English</a> ·
+    <a href="#sdk">第三方 SDK</a> ·
+    <a href="#data">数据来源</a> ·
+    <a href="third-party-notices.html">第三方组件与许可声明</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============================ 中文 ============================ -->
+<section id="zh" lang="zh-CN">
+
+<div class="callout">
+  本页内容与应用内「设置 → 隐私、数据来源与许可」逐段一致，是同一份说明文字的公网版本；
+  应用首次启动时展示的隐私说明同样取自这份文字。如有歧义，以本页中文版本为准。
+</div>
+
+<h2 id="zh-policy">一、隐私政策</h2>
+
+<div class="card">
+  <h3>1. 你的记录</h3>
+  <p>饮食、饮水、体重、设置和内置食物库只保存在这台手机上（Room + DataStore）。备份只会写到你亲自选择的位置，App 不会自动上传。</p>
+</div>
+
+<div class="card">
+  <h3>2. AI 查热量（可选）</h3>
+  <p>如果你在设置里填了自己的 Agnes API key，你输入的食物描述会发给该服务用于估算热量；不填 key 就完全不发任何 AI 请求。</p>
+</div>
+
+<div class="card">
+  <h3>3. 广告</h3>
+  <p>同意之后，uni-ad 聚合的广告渠道（章鱼 / Sigmob / 泛连）会在 App 运行期间收集设备标识（如 OAID）、网络状态、已安装应用列表等信息，用于投放广告与反作弊。它们各自受其隐私政策约束；广告标识可以在系统设置里重置。</p>
+</div>
+
+<div class="card">
+  <h3>4. 内置食物数据</h3>
+  <p>随包内置的食物数据来自 Open Food Facts，按开放数据库许可 ODbL 1.0 分发；少量常见食物的数值取自公有领域资料。</p>
+</div>
+
+<div class="card">
+  <h3>5. 系统权限</h3>
+  <p>网络（食物数据、AI 查热量）、存储（导入导出备份、保存拼图）、前台服务（灌库与导入期间不被打断）。不读取通讯录、位置、相机、麦克风。</p>
+</div>
+
+<div class="card">
+  <h3>6. 你的选择</h3>
+  <p>点「不同意」也可以继续用：记录饮食、饮水、体重、看历史都照常，只是广告不会启用、能量无从获得，三个需要能量的图表暂时看不了。之后随时可以在「设置 → 隐私、数据来源与许可」里重新同意。</p>
+</div>
+
+<div class="card">
+  <h3>7. 数据保留与删除</h3>
+  <p>记录保留在本机，直到你在应用里删除、或在系统设置里清除应用数据；卸载即全部删除。你的饮食、饮水、体重不会保存在我们的服务器上。</p>
+</div>
+
+<div class="card">
+  <h3>8. 变更</h3>
+  <p>本说明发生实质变化时会提升版本号，App 下次启动会重新请你确认；只改错字不提升版本号。</p>
+</div>
+
+<div class="card">
+  <h3>9. 联系我们</h3>
+  <p>对隐私有疑问可走设置页的「意见反馈」入口；需要书面说明时也可以走同一入口。</p>
+</div>
+
+<div class="callout">
+  <strong>撤回同意：</strong>撤回同意会停止广告相关的采集并退出 App；你的饮食、饮水、体重记录不会被删除。
+  撤回后广告 SDK 不再启用，再次打开时可以选择重新同意，或仅用基础功能（记账、饮水、体重照常）。
+</div>
+
+<h2 id="sdk">二、第三方 SDK 清单</h2>
+
+<p class="note">下列 SDK 随安装包分发，只服务于激励视频广告；在你同意隐私说明之前，任何一个都不会被初始化。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>SDK</th>
+      <th>提供方</th>
+      <th>用途</th>
+      <th>会上报的信息</th>
+      <th>隐私政策</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>uni-ad 基础 SDK<br><code>uniad-native-release.aar</code></td>
+      <td>数字天堂（北京）网络技术有限公司</td>
+      <td>广告聚合与初始化</td>
+      <td>设备标识（如 OAID）、网络状态、广告曝光与点击事件</td>
+      <td><a href="https://dcloud.io/license/uni-ad.html" rel="nofollow noopener">dcloud.io/license/uni-ad.html</a><br><a href="https://uniad.dcloud.net.cn" rel="nofollow noopener">uniad.dcloud.net.cn</a></td>
+    </tr>
+    <tr>
+      <td>章鱼广告 SDK<br><code>octopus_ad_sdk_2.5.10.5.aar</code><br><code>uniad-zy-release.aar</code></td>
+      <td>北京圣盈科技有限公司</td>
+      <td>广告素材的加载与展示</td>
+      <td>设备标识、网络状态、广告事件；并为下载类素材声明安装包相关权限</td>
+      <td><a href="https://doc.adintl.cn/docs/SDK%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96/UsePrivacy" rel="nofollow noopener">doc.adintl.cn/docs/SDK隐私政策/UsePrivacy</a><br><a href="https://adintl.cn" rel="nofollow noopener">adintl.cn</a></td>
+    </tr>
+    <tr>
+      <td>Sigmob 广告 SDK<br><code>windAd.aar</code><br><code>wind-common.aar</code><br><code>uniad-sgm-release.aar</code></td>
+      <td>北京创智汇聚科技股份有限公司</td>
+      <td>广告素材的加载与展示</td>
+      <td>设备标识、网络与 Wi-Fi 状态、已安装应用列表、广告事件</td>
+      <td><a href="https://doc.sigmob.com/sigmob/143" rel="nofollow noopener">doc.sigmob.com/sigmob/143</a><br><a href="https://sigmob.com" rel="nofollow noopener">sigmob.com</a></td>
+    </tr>
+    <tr>
+      <td>泛连广告 SDK<br><code>Funlink_2.8.8_76006310_release.aar</code><br><code>Funlink_adapter_uniad_2.8.4_74659082_release.aar</code></td>
+      <td>北京泛连科技有限公司</td>
+      <td>广告素材的加载与展示</td>
+      <td>设备标识、网络状态、广告事件</td>
+      <td><a href="https://adfunlink.com/doc/privacy.html" rel="nofollow noopener">adfunlink.com/doc/privacy.html</a><br><a href="https://adfunlink.com" rel="nofollow noopener">adfunlink.com</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="data">三、数据来源与许可</h2>
+
+<p>内置食物库来自 Open Food Facts 官方全量导出（3,325,585 条，版本 off-2026-11-22-aquo），数据库按 ODbL 1.0、内容按 DbCL 1.0 分发。
+<strong>Contains information from Open Food Facts, made available under the Open Database License (ODbL).</strong></p>
+
+<p>常见食物的参考值来自 USDA FoodData Central SR Legacy（CC0 1.0 公有领域）。</p>
+
+<h2 id="licenses">四、开源许可</h2>
+
+<p>本 App 使用 AndroidX 与 Jetpack Compose、OkHttp、Gson、Kotlin 标准库（Apache-2.0），Glide（BSD-2-Clause 与 Apache-2.0）以及 android-gif-drawable（MIT）。
+随源码分发的 <a href="third-party-notices.html">第三方组件与许可声明</a>含完整许可文本与版权声明。</p>
+
+<table>
+  <thead>
+    <tr><th>组件</th><th>版本</th><th>许可</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>AndroidX Core / AppCompat / Activity-Compose / Navigation-Compose / Lifecycle / Room / DataStore / RecyclerView</td><td>1.13.1 / 1.7.0 / 1.10.1 / 2.8.5 / 2.9.0 / 2.7.2 / 1.1.1 / 1.3.2</td><td>Apache-2.0</td></tr>
+    <tr><td>Jetpack Compose（BOM 2025.06.01：ui / material3）</td><td>BOM 2025.06.01</td><td>Apache-2.0</td></tr>
+    <tr><td>Kotlin 标准库与协程</td><td>随 Kotlin 2.x 工具链</td><td>Apache-2.0</td></tr>
+    <tr><td>OkHttp</td><td>4.12.0</td><td>Apache-2.0</td></tr>
+    <tr><td>Gson</td><td>2.11.0</td><td>Apache-2.0</td></tr>
+    <tr><td>Glide</td><td>4.12.0</td><td>BSD-2-Clause（内含 Apache-2.0 的 disklrucache 与 MIT 的 gif_decoder）</td></tr>
+    <tr><td>android-gif-drawable</td><td>1.2.29</td><td>MIT（内含 GIFLib 5.1.3 与部分 SKIA 代码）</td></tr>
+  </tbody>
+</table>
+
+<h2 id="zh-contact">五、开发者与联系方式</h2>
+
+<p>开发者：<span class="dev-name">张辉（个人开发者）</span><br>
+联系邮箱：<a href="mailto:zhanghui20171111@163.com">zhanghui20171111@163.com</a></p>
+
+<p class="note">本页与首启隐私说明同源；如有歧义以中文版本为准。</p>
+
+</section>
+
+<hr>
+
+<!-- ============================ English ============================ -->
+<section id="en" lang="en">
+
+<h2 id="en-policy">Privacy Policy</h2>
+
+<p class="note">This page carries the same text as <em>Settings → Privacy, data and licences</em> inside the app.
+Where the two differ, the Chinese version above prevails.</p>
+
+<div class="card">
+  <h3>1. Your records</h3>
+  <p>Meals, water, weight, settings and the built-in food library are stored only on this device (Room + DataStore). A backup is written to a location you pick yourself; the app never uploads it.</p>
+</div>
+
+<div class="card">
+  <h3>2. Calorie lookup by AI (optional)</h3>
+  <p>If you enter your own Agnes API key in Settings, the food text you type is sent to that service to estimate calories. Without a key no AI request is made at all.</p>
+</div>
+
+<div class="card">
+  <h3>3. Ads</h3>
+  <p>After you agree, the ad networks behind uni-ad (Octopus, Sigmob, Funlink) may collect a device identifier such as OAID, network state and the list of installed apps while the app runs, for ad delivery and fraud prevention. Each network is bound by its own privacy policy. You can reset your advertising ID in system settings.</p>
+</div>
+
+<div class="card">
+  <h3>4. Bundled food data</h3>
+  <p>The bundled food data comes from Open Food Facts and is distributed under the Open Database License (ODbL) 1.0. The small built-in table of common foods uses public-domain nutrient values.</p>
+</div>
+
+<div class="card">
+  <h3>5. System permissions</h3>
+  <p>Network (food data, AI lookup), storage (import and export backups, save puzzle images) and a foreground service (so library seeding and imports are not interrupted). The app does not read contacts, location, camera or microphone.</p>
+</div>
+
+<div class="card">
+  <h3>6. Your choice</h3>
+  <p>Declining still lets you use the app: logging meals, water and weight, and reading your history all work. What does not work is ads, so no energy can be earned and the three charts that need energy stay locked. You can agree later under Settings &gt; Privacy, data and licences.</p>
+</div>
+
+<div class="card">
+  <h3>7. Retention and deletion</h3>
+  <p>Records stay on this device until you delete them in the app or clear the app data in system settings; uninstalling removes everything. Your meals, water, weight are never stored on our servers.</p>
+</div>
+
+<div class="card">
+  <h3>8. Changes</h3>
+  <p>When this notice changes in substance the version number goes up and the app asks you to confirm again on the next start. Fixing a typo does not.</p>
+</div>
+
+<div class="card">
+  <h3>9. Contact</h3>
+  <p>Questions about privacy can go through the feedback entry in Settings; the same channel works if you need the notice in writing.</p>
+</div>
+
+<div class="callout">
+  <strong>Withdrawing consent</strong> stops the ad-related collection and closes the app. Your meal, water and weight records are not deleted.
+</div>
+
+<h2 id="en-sdk">Third-party SDKs</h2>
+
+<p class="note">These SDKs ship inside the APK and only serve the rewarded video ad. None of them is initialised before you accept the privacy notice.</p>
+
+<table>
+  <thead>
+    <tr><th>SDK</th><th>Provider</th><th>Purpose</th><th>Reports</th><th>Privacy policy</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>uni-ad base SDK<br><code>uniad-native-release.aar</code></td>
+      <td>DCloud (Digital Heaven Beijing Network Technology Co., Ltd.)</td>
+      <td>Ad mediation and initialisation</td>
+      <td>A device identifier such as OAID, network state, ad impressions and clicks</td>
+      <td><a href="https://dcloud.io/license/uni-ad.html" rel="nofollow noopener">dcloud.io/license/uni-ad.html</a><br><a href="https://uniad.dcloud.net.cn" rel="nofollow noopener">uniad.dcloud.net.cn</a></td>
+    </tr>
+    <tr>
+      <td>Octopus ad SDK<br><code>octopus_ad_sdk_2.5.10.5.aar</code><br><code>uniad-zy-release.aar</code></td>
+      <td>Beijing Shengying Technology Co., Ltd.</td>
+      <td>Loads and renders ad creatives</td>
+      <td>Device identifiers, network state and ad events, and declares package-install related permissions for download-style creatives</td>
+      <td><a href="https://doc.adintl.cn/docs/SDK%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96/UsePrivacy" rel="nofollow noopener">doc.adintl.cn/docs/SDK隐私政策/UsePrivacy</a><br><a href="https://adintl.cn" rel="nofollow noopener">adintl.cn</a></td>
+    </tr>
+    <tr>
+      <td>Sigmob ad SDK<br><code>windAd.aar</code><br><code>wind-common.aar</code><br><code>uniad-sgm-release.aar</code></td>
+      <td>Beijing Chuangzhi Huiju Technology Co., Ltd.</td>
+      <td>Loads and renders ad creatives</td>
+      <td>Device identifiers, network and Wi-Fi state, the list of installed apps and ad events</td>
+      <td><a href="https://doc.sigmob.com/sigmob/143" rel="nofollow noopener">doc.sigmob.com/sigmob/143</a><br><a href="https://sigmob.com" rel="nofollow noopener">sigmob.com</a></td>
+    </tr>
+    <tr>
+      <td>Funlink ad SDK<br><code>Funlink_2.8.8_76006310_release.aar</code><br><code>Funlink_adapter_uniad_2.8.4_74659082_release.aar</code></td>
+      <td>Beijing Fanlian Technology Co., Ltd.</td>
+      <td>Loads and renders ad creatives</td>
+      <td>Device identifiers, network state and ad events</td>
+      <td><a href="https://adfunlink.com/doc/privacy.html" rel="nofollow noopener">adfunlink.com/doc/privacy.html</a><br><a href="https://adfunlink.com" rel="nofollow noopener">adfunlink.com</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="en-data">Data sources and licences</h2>
+
+<p>The bundled food library is the official Open Food Facts export (3,325,585 records, release off-2026-11-22-aquo), distributed under the Open Database License (ODbL) 1.0 for the database and DbCL 1.0 for the contents.
+<strong>Contains information from Open Food Facts, made available under the Open Database License (ODbL).</strong></p>
+
+<p>Reference values for common foods come from USDA FoodData Central SR Legacy (CC0 1.0, public domain).</p>
+
+<h2 id="en-licenses">Open-source licences</h2>
+
+<p>This app uses AndroidX and Jetpack Compose, OkHttp, Gson and the Kotlin standard library (Apache-2.0), Glide (BSD-2-Clause and Apache-2.0) and android-gif-drawable (MIT).
+<a href="third-party-notices.html">Third-party notices</a>, shipped with the source, carries the full licence texts and copyright notices.</p>
+
+<h2 id="en-contact">Developer and contact</h2>
+
+<p>Developer: <span class="dev-name">Zhang Hui (individual developer)</span><br>
+Email: <a href="mailto:zhanghui20171111@163.com">zhanghui20171111@163.com</a></p>
+
+<p class="note">This page shares its source with the first-launch notice; the Chinese version is the authoritative one.</p>
+
+</section>
+
+</main>
+
+<footer class="page-foot">
+  <p>我的卡路里我的水 / My Calorie My Water · 包名 <code>com.mycaloriemywater</code></p>
+  <p>隐私政策版本 v1 · 生效日期 2026-12-11</p>
+  <p><a href="third-party-notices.html">第三方组件与许可声明 / Third-party notices</a></p>
+</footer>
+
+</div>
+</body>
+</html>

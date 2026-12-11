@@ -1,0 +1,204 @@
+/* 我的卡路里我的水 · 公开隐私页样式（2026-12-11）
+   两份页面共用：index.html（隐私政策）、third-party-notices.html（第三方声明）。
+   刻意保持零依赖、零脚本，商店审核用的页面不该有加载失败的可能。 */
+
+:root {
+  --fg: #1c1b1f;
+  --fg-dim: #5c5a60;
+  --bg: #fdfcfd;
+  --card: #ffffff;
+  --line: #e4e1e6;
+  --accent: #2f6f4f;
+  --warn-bg: #fdf5e6;
+  --warn-line: #e8c98a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e9e6ec;
+    --fg-dim: #a9a5b0;
+    --bg: #16141a;
+    --card: #1f1d23;
+    --line: #35313b;
+    --accent: #7fc7a3;
+    --warn-bg: #2a2317;
+    --warn-line: #6b5730;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  padding: 0 16px 64px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.75 -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC",
+        "Noto Sans CJK SC", Roboto, sans-serif;
+}
+
+.wrap { max-width: 780px; margin: 0 auto; }
+
+header.page-head {
+  padding: 40px 0 12px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 8px;
+}
+
+.brand {
+  margin: 0 0 8px;
+  font-size: 14px;
+  letter-spacing: .04em;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.meta {
+  margin: 0;
+  font-size: 13px;
+  color: var(--fg-dim);
+}
+
+nav.jump {
+  margin: 18px 0 4px;
+  font-size: 14px;
+  color: var(--fg-dim);
+}
+
+nav.jump a { color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h2 {
+  font-size: 22px;
+  margin: 40px 0 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+h3 {
+  font-size: 17px;
+  margin: 26px 0 6px;
+}
+
+p { margin: 0 0 12px; }
+
+ul, ol { margin: 0 0 12px; padding-left: 22px; }
+li { margin: 4px 0; }
+
+.section-num {
+  display: inline-block;
+  min-width: 1.6em;
+  color: var(--accent);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 0 0 14px;
+}
+
+.note {
+  font-size: 14px;
+  color: var(--fg-dim);
+}
+
+.callout {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-line);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 18px 0;
+  font-size: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 18px;
+  font-size: 14px;
+  display: block;
+  overflow-x: auto;
+}
+
+thead th {
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--line);
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+tbody td {
+  border-bottom: 1px solid var(--line);
+  padding: 10px;
+  vertical-align: top;
+}
+
+tbody tr:last-child td { border-bottom: none; }
+
+code, kbd {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 13px;
+  background: rgba(127, 127, 127, .14);
+  border-radius: 4px;
+  padding: 1px 5px;
+  word-break: break-all;
+}
+
+pre {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+pre code { background: none; padding: 0; }
+
+blockquote {
+  margin: 12px 0;
+  padding: 10px 16px;
+  border-left: 3px solid var(--accent);
+  background: var(--card);
+  color: var(--fg);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 40px 0;
+}
+
+footer.page-foot {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--fg-dim);
+}
+
+footer.page-foot p { margin: 0 0 6px; }
+
+[lang="en"] { hyphens: auto; }
+
+@media print {
+  body { background: #fff; color: #000; }
+  nav.jump, .lang-switch { display: none; }
+  a { color: #000; text-decoration: underline; }
+  pre { white-space: pre-wrap; }
+}
