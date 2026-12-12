@@ -47,7 +47,7 @@
 
 <div class="card">
   <h3>3. 广告</h3>
-  <p>同意之后，uni-ad 聚合的广告渠道（章鱼 / Sigmob / 泛连）会在 App 运行期间收集设备标识（如 OAID）、网络状态、已安装应用列表等信息，用于投放广告与反作弊。它们各自受其隐私政策约束；广告标识可以在系统设置里重置。</p>
+  <p>同意之后，uni-ad 聚合的广告渠道（章鱼 / Sigmob / 泛连）会在 App 运行期间收集设备标识（如 OAID）、网络状态等信息，用于投放广告与反作弊。这几个广告 SDK 本身具备读取已安装应用列表的能力，但本应用已在打包阶段关闭该权限，实际不会读取你的应用列表。它们各自受其隐私政策约束；广告标识可以在系统设置里重置。</p>
 </div>
 
 <div class="card">
@@ -118,7 +118,7 @@
       <td>Sigmob 广告 SDK<br><code>windAd.aar</code><br><code>wind-common.aar</code><br><code>uniad-sgm-release.aar</code></td>
       <td>北京创智汇聚科技股份有限公司</td>
       <td>广告素材的加载与展示</td>
-      <td>设备标识、网络与 Wi-Fi 状态、已安装应用列表、广告事件</td>
+      <td>设备标识、网络与 Wi-Fi 状态、广告事件；具备读取应用列表的能力，但本应用已在打包阶段关闭该权限</td>
       <td><a href="https://doc.sigmob.com/sigmob/143" rel="nofollow noopener">doc.sigmob.com/sigmob/143</a><br><a href="https://sigmob.com" rel="nofollow noopener">sigmob.com</a></td>
     </tr>
     <tr>
@@ -189,7 +189,7 @@ Where the two differ, the Chinese version above prevails.</p>
 
 <div class="card">
   <h3>3. Ads</h3>
-  <p>After you agree, the ad networks behind uni-ad (Octopus, Sigmob, Funlink) may collect a device identifier such as OAID, network state and the list of installed apps while the app runs, for ad delivery and fraud prevention. Each network is bound by its own privacy policy. You can reset your advertising ID in system settings.</p>
+  <p>After you agree, the ad networks behind uni-ad (Octopus, Sigmob, Funlink) may collect a device identifier such as OAID and network state while the app runs, for ad delivery and fraud prevention. These ad SDKs are capable of reading the list of installed apps, but this app disables that permission at build time, so your app list is never read. Each network is bound by its own privacy policy. You can reset your advertising ID in system settings.</p>
 </div>
 
 <div class="card">
@@ -253,7 +253,7 @@ Where the two differ, the Chinese version above prevails.</p>
       <td>Sigmob ad SDK<br><code>windAd.aar</code><br><code>wind-common.aar</code><br><code>uniad-sgm-release.aar</code></td>
       <td>Beijing Chuangzhi Huiju Technology Co., Ltd.</td>
       <td>Loads and renders ad creatives</td>
-      <td>Device identifiers, network and Wi-Fi state, the list of installed apps and ad events</td>
+      <td>Device identifiers, network and Wi-Fi state and ad events; the SDK is capable of reading the list of installed apps, but this app disables that permission at build time</td>
       <td><a href="https://doc.sigmob.com/sigmob/143" rel="nofollow noopener">doc.sigmob.com/sigmob/143</a><br><a href="https://sigmob.com" rel="nofollow noopener">sigmob.com</a></td>
     </tr>
     <tr>
