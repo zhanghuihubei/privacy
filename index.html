@@ -13,7 +13,7 @@
 <header class="page-head">
   <p class="brand">我的卡路里我的水 · My Calorie My Water</p>
   <h1>隐私政策</h1>
-  <p class="meta">版本 v2 · 生效日期 2026-12-18 · 适用于 Android 应用 <code>com.mycaloriemywater</code></p>
+  <p class="meta">版本 v3 · 生效日期 2026-12-30 · 适用于 Android 应用 <code>com.mycaloriemywater</code></p>
   <nav class="jump">
     <a href="#zh">中文</a> ·
     <a href="#en">English</a> ·
@@ -47,7 +47,7 @@
 
 <div class="card">
   <h3>3. 广告</h3>
-  <p>本应用自身不收集 Android ID、OAID、IMEI、MAC 地址等设备标识符。只有在你同意本说明后，uni-ad 聚合的广告渠道（uni-ad 基础 SDK、章鱼 / Sigmob / 泛连 / 快手）才会在 App 运行期间为广告投放、广告归因与反作弊收集以下信息：设备标识符（<strong>OAID、Android ID、IMEI、MAC 地址</strong>及其他设备标识符）、设备信息（加速度传感器、陀螺仪数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件。收集方式为经你同意后由各广告 SDK 自动采集并传输给对应 SDK 提供方；本应用自身不读取应用安装列表。各 SDK 受其各自隐私政策约束，广告标识可以在系统设置里重置。</p>
+  <p>本应用自身不收集 Android ID、OAID、IMEI、MAC 地址等设备标识符。只有在你同意本说明后，uni-ad 聚合的广告渠道（uni-ad 基础 SDK、章鱼 / Sigmob / 泛连 / 快手）才会在 App 运行期间为广告投放、广告归因与反作弊收集以下信息：设备标识符（<strong>OAID、Android ID、IMEI、MAC 地址</strong>及其他设备标识符）、设备信息（加速度传感器、陀螺仪、重力传感器数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件。收集方式为经你同意后由各广告 SDK 自动采集并传输给对应 SDK 提供方；本应用自身不读取应用安装列表。各 SDK 受其各自隐私政策约束，广告标识可以在系统设置里重置。</p>
 </div>
 
 <div class="card">
@@ -57,7 +57,7 @@
 
 <div class="card">
   <h3>5. 系统权限</h3>
-  <p>网络（食物数据、AI 查热量、广告）、前台服务（仅在你主动导入/导出备份期间使用，自动灌库不会启动）。本应用不申请通讯录、位置、相机、麦克风权限，也不申请存储权限：备份导入导出使用系统文件选择器，拼图成品在 Android 10 及以上通过 MediaStore 写入相册，旧系统保存到应用私有目录。广告 SDK 会在你同意后读取设备标识（如 MAC 地址、Android ID、OAID）与传感器（加速度、陀螺仪）数据用于广告归因与反作弊。</p>
+  <p>网络（食物数据、AI 查热量、广告）、前台服务（仅在你主动导入/导出备份期间使用，自动灌库不会启动）。本应用不申请通讯录、位置、相机、麦克风权限，也不申请存储权限：备份导入导出使用系统文件选择器，拼图成品在 Android 10 及以上通过 MediaStore 写入相册，旧系统保存到应用私有目录。广告 SDK 会在你同意后读取设备标识（如 MAC 地址、Android ID、OAID）与传感器（加速度、陀螺仪、重力）数据用于广告归因与反作弊。</p>
 </div>
 
 <div class="card">
@@ -104,35 +104,35 @@
       <td>uni-ad 基础 SDK<br><code>uniad-native-release.aar</code></td>
       <td>数字天堂（北京）网络技术有限公司</td>
       <td>广告聚合与初始化</td>
-      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
+      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪、重力传感器数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
       <td><a href="https://dcloud.io/license/uni-ad.html" rel="nofollow noopener">dcloud.io/license/uni-ad.html</a><br><a href="https://uniad.dcloud.net.cn" rel="nofollow noopener">uniad.dcloud.net.cn</a></td>
     </tr>
     <tr>
       <td>章鱼广告 SDK<br><code>octopus_ad_sdk_2.5.10.5.aar</code><br><code>uniad-zy-release.aar</code></td>
       <td>北京圣盈科技有限公司</td>
       <td>广告素材的加载与展示</td>
-      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传；并为下载类素材声明安装包相关权限</td>
+      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪、重力传感器数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传；并为下载类素材声明安装包相关权限</td>
       <td><a href="https://doc.adintl.cn/docs/SDK%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96/UsePrivacy" rel="nofollow noopener">doc.adintl.cn/docs/SDK隐私政策/UsePrivacy</a><br><a href="https://adintl.cn" rel="nofollow noopener">adintl.cn</a></td>
     </tr>
     <tr>
       <td>Sigmob 广告 SDK<br><code>windAd.aar</code><br><code>wind-common.aar</code><br><code>uniad-sgm-release.aar</code></td>
       <td>北京创智汇聚科技股份有限公司</td>
       <td>广告素材的加载与展示</td>
-      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
+      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪、重力传感器数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
       <td><a href="https://doc.sigmob.com/sigmob/143" rel="nofollow noopener">doc.sigmob.com/sigmob/143</a><br><a href="https://sigmob.com" rel="nofollow noopener">sigmob.com</a></td>
     </tr>
     <tr>
       <td>泛连广告 SDK<br><code>Funlink_2.8.8_76006310_release.aar</code><br><code>Funlink_adapter_uniad_2.8.4_74659082_release.aar</code></td>
       <td>北京泛连科技有限公司</td>
       <td>广告素材的加载与展示</td>
-      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
+      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪、重力传感器数据）、网络与 Wi-Fi 状态、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
       <td><a href="https://adfunlink.com/doc/privacy.html" rel="nofollow noopener">adfunlink.com/doc/privacy.html</a><br><a href="https://adfunlink.com" rel="nofollow noopener">adfunlink.com</a></td>
     </tr>
     <tr>
       <td>快手联盟广告 SDK<br><code>ks_adsdk-ad.aar</code><br><code>uniad-ks-release.aar</code></td>
       <td>北京快手广告有限公司</td>
       <td>广告素材的加载与展示</td>
-      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪数据）、设备与网络信息、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
+      <td>设备标识符（如 OAID、Android ID、IMEI、MAC 地址）、设备信息（加速度传感器、陀螺仪、重力传感器数据）、设备与网络信息、应用安装列表、广告曝光与点击事件；目的：广告投放、归因与反作弊；方式：经你同意后，在 App 运行期间自动收集并上传</td>
       <td><a href="https://u.kuaishou.com/home/detail/1290" rel="nofollow noopener">u.kuaishou.com/home/detail/1290</a></td>
     </tr>
   </tbody>
@@ -196,7 +196,7 @@ Where the two differ, the Chinese version above prevails.</p>
 
 <div class="card">
   <h3>3. Ads</h3>
-  <p>This app itself does not collect device identifiers such as Android ID, OAID, IMEI or MAC address. Only after you agree to this notice may the ad networks behind uni-ad (the uni-ad base SDK, Octopus, Sigmob, Funlink and Kuaishou) collect the following while the app runs, for ad delivery, attribution and fraud prevention: device identifiers (<strong>OAID, Android ID, IMEI, MAC address</strong> and other device identifiers), device information (accelerometer and gyroscope data), network and Wi-Fi state, the list of installed apps, and ad impressions and clicks. Collection happens automatically after you consent, and the data is sent to the relevant SDK provider; this app itself does not read your installed-app list. Each network is bound by its own privacy policy. You can reset your advertising ID in system settings.</p>
+  <p>This app itself does not collect device identifiers such as Android ID, OAID, IMEI or MAC address. Only after you agree to this notice may the ad networks behind uni-ad (the uni-ad base SDK, Octopus, Sigmob, Funlink and Kuaishou) collect the following while the app runs, for ad delivery, attribution and fraud prevention: device identifiers (<strong>OAID, Android ID, IMEI, MAC address</strong> and other device identifiers), device information (accelerometer, gyroscope and gravity sensor data), network and Wi-Fi state, the list of installed apps, and ad impressions and clicks. Collection happens automatically after you consent, and the data is sent to the relevant SDK provider; this app itself does not read your installed-app list. Each network is bound by its own privacy policy. You can reset your advertising ID in system settings.</p>
 </div>
 
 <div class="card">
@@ -206,7 +206,7 @@ Where the two differ, the Chinese version above prevails.</p>
 
 <div class="card">
   <h3>5. System permissions</h3>
-  <p>Network (food data, AI lookup, ads) and a foreground service (used only while you actively import or export a backup; automatic library seeding does not start it). The app does not request contacts, location, camera, microphone or storage permissions: backup import/export uses the system file picker, and puzzle images are written to the gallery via MediaStore on Android 10+ or to the app-private folder on older systems. After you consent, ad SDKs may read device identifiers (such as MAC address, Android ID and OAID) and sensor data (accelerometer, gyroscope) for ad attribution and fraud prevention.</p>
+  <p>Network (food data, AI lookup, ads) and a foreground service (used only while you actively import or export a backup; automatic library seeding does not start it). The app does not request contacts, location, camera, microphone or storage permissions: backup import/export uses the system file picker, and puzzle images are written to the gallery via MediaStore on Android 10+ or to the app-private folder on older systems. After you consent, ad SDKs may read device identifiers (such as MAC address, Android ID and OAID) and sensor data (accelerometer, gyroscope, gravity sensor) for ad attribution and fraud prevention.</p>
 </div>
 
 <div class="card">
@@ -246,35 +246,35 @@ Where the two differ, the Chinese version above prevails.</p>
       <td>uni-ad base SDK<br><code>uniad-native-release.aar</code></td>
       <td>DCloud (Digital Heaven Beijing Network Technology Co., Ltd.)</td>
       <td>Ad mediation and initialisation</td>
-      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer and gyroscope data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
+      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer, gyroscope and gravity sensor data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
       <td><a href="https://dcloud.io/license/uni-ad.html" rel="nofollow noopener">dcloud.io/license/uni-ad.html</a><br><a href="https://uniad.dcloud.net.cn" rel="nofollow noopener">uniad.dcloud.net.cn</a></td>
     </tr>
     <tr>
       <td>Octopus ad SDK<br><code>octopus_ad_sdk_2.5.10.5.aar</code><br><code>uniad-zy-release.aar</code></td>
       <td>Beijing Shengying Technology Co., Ltd.</td>
       <td>Loads and renders ad creatives</td>
-      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer and gyroscope data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent; declares package-install related permissions for download-style creatives</td>
+      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer, gyroscope and gravity sensor data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent; declares package-install related permissions for download-style creatives</td>
       <td><a href="https://doc.adintl.cn/docs/SDK%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96/UsePrivacy" rel="nofollow noopener">doc.adintl.cn/docs/SDK隐私政策/UsePrivacy</a><br><a href="https://adintl.cn" rel="nofollow noopener">adintl.cn</a></td>
     </tr>
     <tr>
       <td>Sigmob ad SDK<br><code>windAd.aar</code><br><code>wind-common.aar</code><br><code>uniad-sgm-release.aar</code></td>
       <td>Beijing Chuangzhi Huiju Technology Co., Ltd.</td>
       <td>Loads and renders ad creatives</td>
-      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer and gyroscope data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
+      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer, gyroscope and gravity sensor data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
       <td><a href="https://doc.sigmob.com/sigmob/143" rel="nofollow noopener">doc.sigmob.com/sigmob/143</a><br><a href="https://sigmob.com" rel="nofollow noopener">sigmob.com</a></td>
     </tr>
     <tr>
       <td>Funlink ad SDK<br><code>Funlink_2.8.8_76006310_release.aar</code><br><code>Funlink_adapter_uniad_2.8.4_74659082_release.aar</code></td>
       <td>Beijing Fanlian Technology Co., Ltd.</td>
       <td>Loads and renders ad creatives</td>
-      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer and gyroscope data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
+      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer, gyroscope and gravity sensor data), network and Wi-Fi state, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
       <td><a href="https://adfunlink.com/doc/privacy.html" rel="nofollow noopener">adfunlink.com/doc/privacy.html</a><br><a href="https://adfunlink.com" rel="nofollow noopener">adfunlink.com</a></td>
     </tr>
     <tr>
       <td>Kuaishou Union ad SDK<br><code>ks_adsdk-ad.aar</code><br><code>uniad-ks-release.aar</code></td>
       <td>Beijing Kuaishou Advertising Co., Ltd.</td>
       <td>Loads and renders ad creatives</td>
-      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer and gyroscope data), device and network information, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
+      <td>Device identifiers (such as OAID, Android ID, IMEI, MAC address), device information (accelerometer, gyroscope and gravity sensor data), device and network information, installed app list, ad impressions and clicks; purpose: ad delivery, attribution and fraud prevention; method: collected and uploaded automatically while the app runs after you consent</td>
       <td><a href="https://u.kuaishou.com/home/detail/1290" rel="nofollow noopener">u.kuaishou.com/home/detail/1290</a></td>
     </tr>
   </tbody>
@@ -305,7 +305,7 @@ Email: <a href="mailto:zhanghui20171111@163.com">zhanghui20171111@163.com</a></p
 
 <footer class="page-foot">
   <p>我的卡路里我的水 / My Calorie My Water · 包名 <code>com.mycaloriemywater</code></p>
-  <p>隐私政策版本 v2 · 生效日期 2026-12-18</p>
+  <p>隐私政策版本 v3 · 生效日期 2026-12-30</p>
   <p><a href="third-party-notices.html">第三方组件与许可声明 / Third-party notices</a></p>
 </footer>
 
