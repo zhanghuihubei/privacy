@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>我的卡路里我的水 · 喝水 + 卡路里 + 体重</title>
-<meta name="description" content="「我的卡路里我的水」是一个 Android 记录类 App：一句话记饮食、喝水打卡、卡路里欠账、体重趋势。免费、不用注册、数据只存在手机里。">
+<title>我的卡路里我的水 · 喝水 + 卡路里 + 运动 + 体重</title>
+<meta name="description" content="「我的卡路里我的水」是一个 Android 记录类 App：一句话记饮食、喝水打卡、记录运动、估算静息消耗、卡路里欠账、体重趋势。免费、不用注册、数据只存在手机里。">
 <meta name="theme-color" content="#fdfcfd">
 <link rel="icon" href="assets/icon-256.png">
 <!-- 落地页固定地址：https://zhanghuihubei.github.io/privacy/app/
@@ -196,7 +196,7 @@ body {
   <header class="hero">
     <img src="assets/icon-256.png" alt="我的卡路里我的水 应用图标">
     <h1>我的卡路里我的水</h1>
-    <p class="tagline">喝水、卡路里、体重，一个 App 记完</p>
+    <p class="tagline">喝水、卡路里、运动、体重，一个 App 记完</p>
     <p class="facts">已在 vivo 应用商店上架 · 免费 · 不用注册 · 数据只在手机里</p>
   </header>
 
@@ -231,7 +231,6 @@ body {
           <h3>还在上架</h3>
           <div class="store-row">
             <span class="store wait">华为应用市场 <small>审核中</small></span>
-            <span class="store wait">OPPO 软件商店 <small>准备中</small></span>
             <span class="store wait">豌豆荚 <small>准备中</small></span>
             <span class="store wait">Amazon Appstore <small>准备中</small></span>
           </div>
@@ -258,19 +257,27 @@ body {
       <ul class="features">
         <li>
           <b>一句话记饮食</b>
-          <span>直接打「米饭两碗、鸡块 3 块、一勺半糖」，自动算热量。内置 330 万条食物热量库，断网也能查。</span>
+          <span>直接打「米饭两碗、鸡块 3 块、一勺半糖」，自动算热量。内置离线食物库：中文约 2.1 万条 + Open Food Facts 包装食品约 330 万条（各国原文品名），断网也能查。</span>
         </li>
         <li>
           <b>喝水打卡</b>
           <span>按天记杯数，今天多喝的自动补以前的缺口，不用自己算。</span>
         </li>
         <li>
+          <b>记录运动</b>
+          <span>跑步、走路、骑行、游泳、跳绳、力量训练等，填距离或时长，按当前体重估算消耗；运动消耗直接从今日摄入里抵扣，并联动卡路里图表和体重趋势。</span>
+        </li>
+        <li>
+          <b>静息消耗（BMR）</b>
+          <span>在设置里填身高、体重、生日和性别，按 Mifflin–St Jeor 公式估算每天静息消耗；它和运动消耗一起从今日摄入中扣除，得到真正的净摄入。</span>
+        </li>
+        <li>
           <b>卡路里欠账</b>
-          <span>某天吃多了，记成空心圈。哪天少吃了，第二天 0 点自动抵扣一个圈。还清了才消失。</span>
+          <span>净摄入 = 饮食 − 运动 − 静息消耗。超出预算记成欠账，少吃的部分先还欠账，还完还有剩余就记成结余，以后多吃可以抵扣；首页一眼看到欠多少或结余多少。</span>
         </li>
         <li>
           <b>体重趋势</b>
-          <span>按最近 7 天的摄入往后推，告诉你到月底会停在多少公斤、够不够达到目标。</span>
+          <span>按最近 7 天的平均净摄入（饮食 − 运动 − 静息消耗）往后推，告诉你到月底会停在多少公斤、够不够达到目标。</span>
         </li>
         <li>
           <b>数据是你自己的</b>
@@ -278,7 +285,7 @@ body {
         </li>
         <li>
           <b>单机为主</b>
-          <span>记录不联网也能用。联网只有两种情况：看广告换「能量」，或者你自己填了 AI 接口去查热量。</span>
+          <span>记录、运动消耗和静息消耗都在本机算。联网只有两种情况：看广告换「能量」，或者你自己填了 AI 接口去查热量。</span>
         </li>
       </ul>
     </section>
@@ -290,7 +297,7 @@ body {
         <a href="https://zhanghuihubei.github.io/privacy/third-party-notices.html">第三方组件与许可</a>
       </p>
       <p>问题、建议、想催上架：<a href="mailto:zhanghui20171111@163.com">zhanghui20171111@163.com</a></p>
-      <p>最后更新 2026-12-22</p>
+      <p>最后更新 2026-12-30</p>
     </footer>
 
   </main>
