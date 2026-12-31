@@ -19,8 +19,10 @@
 商店页面出来以后，把对应那一行改成真链接：
 
 ```html
-<a class="store live" href="https://appgallery.huawei.com/app/detail?id=...">华为应用市场 下载</a>
+<a class="store live" href="https://appgallery.huawei.com/app/C120274241">华为应用市场 · 安装</a>
 ```
+
+华为 AppGallery 已上架，appId `C120274241`（2026-12-31 更新到落地页）。
 
 `class="store wait"` 换成 `class="store live"`，把 `span` 换成 `a`，写上 `href`。页面其余部分不用动。
 
